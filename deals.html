@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <title>online store</title>
+  </head>
+  <body>
+
+    <!-- Header page -->
+    <nav class="navbar navbar-expand-md">
+      <div class="container">
+        <div class="d-flex align-items-center">
+          <a href="index.html" class="navbar-brand">
+            <img loading="lazy" src="./images/logo.svg" alt="Logo" class="d-inline-block align-text-top">
+          </a>
+          <a href="index.html" class="navbar-brand pt-2 text-light">Onlinestore</a>
+        </div>
+        <button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#nav-list"><span class="navbar-toggler-icon"></span></button>
+        <ul class="navbar-nav collapse navbar-collapse justify-content-center" id="nav-list">
+          <li class="nav-item fs-5" style="font-weight: 500;"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item fs-5" style="font-weight: 500;"><a href="shop.html" class="nav-link">Shop</a></li>
+          <li class="nav-item fs-5" style="font-weight: 500;"><a href="deals.html" class="nav-link">Deals</a></li>
+          <li class="nav-item d-md-none">
+            <form class="d-flex my-2">
+              <div class="row">
+                <div class="col-10">
+                  <div class="input-group">
+                    <input class="form-control me-2" type="search" placeholder="Search">
+                    <button type="submit" class="input-group-text"><i class="fa-solid fa-search"></i></button>
+                  </div>
+                </div>
+                <div class="col-1">
+                  <a class="nav-link" href="#"><i class="fa-solid fa-heart fa-lg"></i></a>
+                </div>
+                <div class="col-1">
+                  <a class="nav-link" href="login.html"><i class="fa-solid fa-user fa-lg"></i></a>
+                </div>
+              </div>
+            </form>
+          </li>
+        </ul>
+      </div>
+      <form class="d-none d-md-flex">
+        <div class="input-group">
+          <input class="form-control me-2" type="search" placeholder="Search">
+          <button type="submit" class="input-group-text"><i class="fa-solid fa-search"></i></button>
+        </div>
+      </form>
+      <a class="nav-link ms-4 d-none d-md-flex" href="#"><i class="fa-solid fa-heart fa-lg"></i></a>
+      <a class="nav-link mx-4 d-none d-md-flex" href="login.html"><i class="fa-solid fa-user fa-lg"></i></a>
+    </nav>
+
+    <!-- Content page -->
+    <main class="container">
+      <h1 class="text-center my-5 display-5 fw-bold text-success title-page-deals">Best Deals This Week</h1>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mb-5 offset-2 offset-md-1">
+
+        <!-- Card Deal 1 -->
+        <div class="col">
+          <div class="card" style="width: 13rem;">
+            <img loading="lazy" src="./images/apple/phone/apple-iphone-15.jpg" class="card-img-top w-75 mx-auto mt-3" alt="Deal 1">
+            <div class="card-body text-center">
+              <h5 class="card-title">Apple iPhone 15</h5>
+              <p class="card-text text-muted"><del>$800</del> <span class="text-success fw-bold">$750</span></p>
+              <a href="#" class="btn btn-custom-primary" data-bs-toggle="modal" data-bs-target="#card-Modal-Deal-1">Discover More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Deal 2 -->
+        <div class="col ">
+          <div class="card" style="width: 13rem;">
+            <img loading="lazy" src="./images/samsung/phone/samsung-galaxy-a55.jpg" class="card-img-top w-75 mx-auto mt-3" alt="Deal 2">
+            <div class="card-body text-center">
+              <h5 class="card-title" style=" font-size: medium;">Samsung Galaxy A55</h5>
+              <p class="card-text text-muted"><del>$450</del> <span class="text-success fw-bold">$400</span></p>
+              <a href="#" class="btn btn-custom-primary" data-bs-toggle="modal" data-bs-target="#card-Modal-Deal-2">Discover More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Deal 3 -->
+        <div class="col ">
+          <div class="card" style="width: 13rem;">
+            <img loading="lazy" src="./images/xiaomi/ipad/xiaomi-pad-6s-pro-124.jpg" class="card-img-top w-75 mx-auto mt-3" alt="Deal 3">
+            <div class="card-body text-center">
+              <h5 class="card-title">Xiaomi Pad 6S Pro</h5>
+              <p class="card-text text-muted"><del>$600</del> <span class="text-success fw-bold">$560</span></p>
+              <a href="#" class="btn btn-custom-primary" data-bs-toggle="modal" data-bs-target="#card-Modal-Deal-3">Discover More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Deal 4 -->
+        <div class="col ">
+          <div class="card" style="width: 13rem;">
+            <img loading="lazy" src="./images/oppo/phone/oppo-a79-5g.jpg" class="card-img-top w-75 mx-auto mt-3" alt="Deal 4">
+            <div class="card-body text-center">
+              <h5 class="card-title">Oppo A79 5G</h5>
+              <p class="card-text text-muted"><del>$250</del> <span class="text-success fw-bold">$220</span></p>
+              <a href="#" class="btn btn-custom-primary" data-bs-toggle="modal" data-bs-target="#card-Modal-Deal-4">Discover More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Deal 5 -->
+        <div class="col ">
+          <div class="card" style="width: 13rem;">
+            <img loading="lazy" src="./images/google/phone/google-pixel-9-.jpg" class="card-img-top w-75 mx-auto mt-3" alt="Deal 5">
+            <div class="card-body text-center">
+              <h5 class="card-title">Google Pixel 9</h5>
+              <p class="card-text text-muted"><del>$800</del> <span class="text-success fw-bold">$760</span></p>
+              <a href="#" class="btn btn-custom-primary" data-bs-toggle="modal" data-bs-target="#card-Modal-Deal-5">Discover More</a>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </main>
+
+    <!-- Card Model Deal 1-->
+    <div class="modal fade" id="card-Modal-Deal-1" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalProduct1Label">Apple iPhone 15</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <div class="row">
+              <div class="col-md-6 text-center">
+                <div class="container">
+                  <div id="carouselExampleDark1" class="carousel carousel-dark slide mb-2">
+                    <div class="carousel-indicators">
+                      <button data-bs-target="#carouselExampleDark1" data-bs-slide-to="0" class="active"></button>
+                      <button data-bs-target="#carouselExampleDark1" data-bs-slide-to="1"></button>
+                      <button data-bs-target="#carouselExampleDark1" data-bs-slide-to="2"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <img loading="lazy" src="./images/apple/details/apple-iphone-15/download (1).jfif" class="img-fluid rounded" alt="Awesome Product">
+                      </div>
+                      <div class="carousel-item">
+                        <img loading="lazy" src="./images/apple/details/apple-iphone-15/download.jfif" class="img-fluid rounded" alt="Awesome Product">
+                      </div>
+                      <div class="carousel-item">
+                        <img loading="lazy" src="./images/apple/details/apple-iphone-15/images.jfif" class="img-fluid rounded" alt="Awesome Product">
+                      </div>
+                    </div>
+
+                  </div>
+                  <div class="row mt-4">
+                    <div class="col-1 offset-md-1">
+                      <a class="nav-link text-start" href="#comment1"><i class="fa-solid fa-comment fa-lg"></i></i></a>
+                    </div>
+                    <div class="col-1">
+                      <a class="nav-link text-start" href="#"><i class="fa-solid fa-heart fa-lg"></i></a>
+                    </div>
+                    <div class="col-1">
+                      <a class="nav-link text-start" href="#"><i class="fa-solid fa-share-nodes fa-lg"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <p class="lead mt-3 mt-md-0 text-muted"><del>$800</del> <span class="text-success fw-bold">$750</span></p>
+                <p> A fantastic blend of style and substance, offering remarkable features for everyday life.</p>
+                <h6 class="Device-Specifications-Title">Specifications</h6>
+                <ul>
+                  <li><span class="Device-Specifications">Display:</span> 6.1-inch Super Retina XDR display</li>
+                  <li><span class="Device-Specifications">Processor:</span> A16 Bionic chip</li>
+                  <li><span class="Device-Specifications">Storage:</span> 128GB, 256GB, 512GB</li>
+                  <li><span class="Device-Specifications">Camera:</span> Dual-camera system with a 48MP Main and 12MP Ultra Wide</li>
+                  <li><span class="Device-Specifications">Battery:</span>  Up to 20 hours of video playback/li>
+                </ul>
+              </div>
+            </div>
+            <hr>
+            <h6 class="mt-4">User Comments</h6>
+            <div class="mb-3">
+              <small class="text-muted">User123: </small>
+              <p>This product is fantastic! Highly recommend.</p>
+            </div>
+            <form>
+              <div class="mb-3">
+                <label for="comment1" class="form-label">Add a comment:</label>
+                <textarea class="form-control" id="comment1" rows="3"></textarea>
+              </div>
+              <button type="submit" class="btn btn-outline-secondary">Submit Comment</button>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-custom-secondary" data-bs-dismiss="modal">Close</button>
+            <a href="Payment.html" class="btn btn-custom-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card Model Deal 2-->
+    <div class="modal fade" id="card-Modal-Deal-2" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalProduct1Label">Samsung Galaxy A55</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <div class="row">
+              <div class="col-md-6 text-center">
+                <div class="container">
+                  <div id="carouselExampleDark8" class="carousel carousel-dark slide mb-2">
+                    <div class="carousel-indicators">
+                      <button data-bs-target="#carouselExampleDark8" data-bs-slide-to="0" class="active"></button>
+                      <button data-bs-target="#carouselExampleDark8" data-bs-slide-to="1"></button>
+                      <button data-bs-target="#carouselExampleDark8" data-bs-slide-to="2"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <img loading="lazy" src="./images/samsung/details/samsung-galaxy-a55/download (2).jfif" class="img-fluid rounded" alt="Awesome Product">
+                      </div>
+                      <div class="carousel-item">
+                        <img loading="lazy" src="./images/samsung/details/samsung-galaxy-a55/download (3).jfif" class="img-fluid rounded" alt="Awesome Product">
+                      </div>
+                      <div class="carousel-item">
+                        <img loading="lazy" src="./images/samsung/details/samsung-galaxy-a55/download.jfif" class="img-fluid rounded" alt="Awesome Product">
+                      </div>
+                    </div>
+
+                  </div>
+                  <div class="row mt-4">
+                    <div class="col-1 offset-md-1">
+                      <a class="nav-link text-start" href="#comment2"><i class="fa-solid fa-comment fa-lg"></i></i></a>
+                    </div>
+                    <div class="col-1">
+                      <a class="nav-link text-start" href="#"><i class="fa-solid fa-heart fa-lg"></i></a>
+                    </div>
+                    <div class="col-1">
+                      <a class="nav-link text-start" href="#"><i class="fa-solid fa-share-nodes fa-lg"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <p class="lead mt-3 mt-md-0 text-muted"><del>$450</del> <span class="text-success fw-bold">$400</span></p>
+                <p>A fantastic all-rounder with a premium design and a vibrant display, perfect for daily use.</p>
+                <h6 class="Device-Specifications-Title">Specifications</h6>
+                <ul>
+                  <li><span class="Device-Specifications">Display:</span> 6.6-inch Super AMOLED with 120Hz refresh rate</li>
+                  <li><span class="Device-Specifications">Processor:</span> Exynos 1480</li>
+                  <li><span class="Device-Specifications">Storage:</span> 128GB, 256GB, expandable up to 1TB</li>
+                  <li><span class="Device-Specifications">Camera:</span> Triple rear camera with 50MP main sensor and a 32MP front camera</li>
+                  <li><span class="Device-Specifications">Battery:</span> 5000 mAh, with 25W fast charging</li>
+                </ul>
+              </div>
+            </div>
+            <hr>
+            <h6 class="mt-4">User Comments</h6>
+            <div class="mb-3">
+              <small class="text-muted">User123: </small>
+              <p>This product is fantastic! Highly recommend.</p>
+            </div>
+            <form>
+              <div class="mb-3">
+                <label for="comment2" class="form-label">Add a comment:</label>
+                <textarea class="form-control" id="comment2" rows="3"></textarea>
+              </div>
+              <button type="submit" class="btn btn-outline-secondary">Submit Comment</button>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-custom-secondary" data-bs-dismiss="modal">Close</button>
+            <a href="Payment.html" class="btn btn-custom-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card Model Deal 3-->
+    <div class="modal fade" id="card-Modal-Deal-3" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalProduct1Label">Xiaomi Pad 6S Pro</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <div class="row">
+              <div class="col-md-6 text-center">
+                <div class="container">
+                  <div id="carouselExampleDark16" class="carousel carousel-dark slide mb-2">
+                    <div class="carousel-indicators">
+                      <button data-bs-target="#carouselExampleDark16" data-bs-slide-to="0" class="active"></button>
+                      <button data-bs-target="#carouselExampleDark16" data-bs-slide-to="1"></button>
+                      <button data-bs-target="#carouselExampleDark16" data-bs-slide-to="2"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <img loading="lazy" src="./images/xiaomi/details/xiaomi-pad-6s-pro-124/download (1).jfif" class="img-fluid rounded" alt="Awesome Product">
+                      </div>
+                      <div class="carousel-item">
+                        <img loading="lazy" src="./images/xiaomi/details/xiaomi-pad-6s-pro-124/download (3).jfif" class="img-fluid rounded" alt="Awesome Product">
+                      </div>
+                      <div class="carousel-item">
+                        <img loading="lazy" src="./images/xiaomi/details/xiaomi-pad-6s-pro-124/download.jfif" class="img-fluid rounded" alt="Awesome Product">
+                      </div>
+                    </div>
+
+                  </div>
+                  <div class="row m-4">
+                    <div class="col-1 offset-md-1">
+                      <a class="nav-link text-start" href="#comment3"><i class="fa-solid fa-comment fa-lg"></i></i></a>
+                    </div>
+                    <div class="col-1">
+                      <a class="nav-link text-start" href="#"><i class="fa-solid fa-heart fa-lg"></i></a>
+                    </div>
+                    <div class="col-1">
+                      <a class="nav-link text-start" href="#"><i class="fa-solid fa-share-nodes fa-lg"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <p class="lead mt-3 mt-md-0 text-muted"><del>$600</del> <span class="text-success fw-bold">$560</span></p>
+                <p>A powerful and versatile tablet with a large display and high performance, perfect for productivity and entertainment.</p>
+                <h6 class="Device-Specifications-Title">Specifications</h6>
+                <ul>
+                  <li><span class="Device-Specifications">Display:</span> 12.4-inch LCD with 144Hz refresh rate</li>
+                  <li><span class="Device-Specifications">Processor:</span> Snapdragon 8 Gen 2</li>
+                  <li><span class="Device-Specifications">Storage:</span> 256GB, 512GB (no expandable storage)</li>
+                  <li><span class="Device-Specifications">Camera:</span> Dual rear cameras with a 50MP main sensor and a 20MP front camera</li>
+                  <li><span class="Device-Specifications">Battery:</span> 10,000 mAh with 120W HyperCharge</li>
+                </ul>
+              </div>
+            </div>
+            <hr>
+            <h6 class="mt-4">User Comments</h6>
+            <div class="mb-3">
+              <small class="text-muted">User123: </small>
+              <p>This product is fantastic! Highly recommend.</p>
+            </div>
+            <form>
+              <div class="mb-3">
+                <label for="comment3" class="form-label">Add a comment:</label>
+                <textarea class="form-control" id="comment3" rows="3"></textarea>
+              </div>
+              <button type="submit" class="btn btn-outline-secondary">Submit Comment</button>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-custom-secondary" data-bs-dismiss="modal">Close</button>
+            <a href="Payment.html" class="btn btn-custom-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card Model Deal 4-->
+    <div class="modal fade" id="card-Modal-Deal-4" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalProduct1Label">Oppo A79 5G</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <div class="row">
+              <div class="col-md-6 text-center">
+                <div class="container">
+                  <div id="carouselExampleDark21" class="carousel carousel-dark slide mb-2">
+                    <div class="carousel-indicators">
+                      <button data-bs-target="#carouselExampleDark21" data-bs-slide-to="0" class="active"></button>
+                      <button data-bs-target="#carouselExampleDark21" data-bs-slide-to="1"></button>
+                      <button data-bs-target="#carouselExampleDark21" data-bs-slide-to="2"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <img loading="lazy" src="./images/oppo/details/oppo-a79-5g/download (1).jfif" class="img-fluid rounded" alt="Awesome Product">
+                      </div>
+                      <div class="carousel-item">
+                        <img loading="lazy" src="./images/oppo/details/oppo-a79-5g/download (2).jfif" class="img-fluid rounded" alt="Awesome Product">
+                      </div>
+                      <div class="carousel-item">
+                        <img loading="lazy" src="./images/oppo/details/oppo-a79-5g/download.jfif" class="img-fluid rounded" alt="Awesome Product">
+                      </div>
+                    </div>
+
+                  </div>
+                  <div class="row mt-4">
+                    <div class="col-1 offset-md-1">
+                      <a class="nav-link text-start" href="#comment4"><i class="fa-solid fa-comment fa-lg"></i></i></a>
+                    </div>
+                    <div class="col-1">
+                      <a class="nav-link text-start" href="#"><i class="fa-solid fa-heart fa-lg"></i></a>
+                    </div>
+                    <div class="col-1">
+                      <a class="nav-link text-start" href="#"><i class="fa-solid fa-share-nodes fa-lg"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <p class="lead mt-3 mt-md-0 text-muted"><del>$250</del> <span class="text-success fw-bold">$220</span></p>
+                <p>A solid, budget-friendly smartphone with a vibrant display and a long-lasting battery for everyday use.</p>
+                <h6 class="Device-Specifications-Title">Specifications</h6>
+                <ul>
+                  <li><span class="Device-Specifications">Display:</span> 6.72-inch IPS LCD with 90Hz refresh rate</li>
+                  <li><span class="Device-Specifications">Processor:</span> MediaTek Dimensity 6020</li>
+                  <li><span class="Device-Specifications">Storage:</span> 128GB, 256GB (expandable up to 1TB)</li>
+                  <li><span class="Device-Specifications">Camera:</span> 50MP main sensor and 8MP front camera</li>
+                  <li><span class="Device-Specifications">Battery:</span> 5000 mAh with 33W fast charging</li>
+                </ul>
+              </div>
+            </div>
+            <hr>
+            <h6 class="mt-4">User Comments</h6>
+            <div class="mb-3">
+              <small class="text-muted">User123: </small>
+              <p>This product is fantastic! Highly recommend.</p>
+            </div>
+            <form>
+              <div class="mb-3">
+                <label for="comment4" class="form-label">Add a comment:</label>
+                <textarea class="form-control" id="comment4" rows="3"></textarea>
+              </div>
+              <button type="submit" class="btn btn-outline-secondary">Submit Comment</button>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-custom-secondary" data-bs-dismiss="modal">Close</button>
+            <a href="Payment.html" class="btn btn-custom-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card Model Deal 5-->
+    <div class="modal fade" id="card-Modal-Deal-5" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalProduct1Label">Google Pixel 9</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <div class="row">
+              <div class="col-md-6 text-center">
+                <div class="container">
+                  <div id="carouselExampleDark32" class="carousel carousel-dark slide mb-2">
+                    <div class="carousel-indicators">
+                      <button data-bs-target="#carouselExampleDark32" data-bs-slide-to="0" class="active"></button>
+                      <button data-bs-target="#carouselExampleDark32" data-bs-slide-to="1"></button>
+                      <button data-bs-target="#carouselExampleDark32" data-bs-slide-to="2"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <img loading="lazy" src="./images/google/details/google-pixel-9/download (2).jfif" class="img-fluid rounded" alt="Awesome Product">
+                      </div>
+                      <div class="carousel-item">
+                        <img loading="lazy" src="./images/google/details/google-pixel-9/download (3).jfif" class="img-fluid rounded" alt="Awesome Product">
+                      </div>
+                      <div class="carousel-item">
+                        <img loading="lazy" src="./images/google/details/google-pixel-9/download.jfif" class="img-fluid rounded" alt="Awesome Product">
+                      </div>
+                    </div>
+
+                  </div>
+                  <div class="row mt-4">
+                    <div class="col-1 offset-md-1">
+                      <a class="nav-link text-start" href="#comment5"><i class="fa-solid fa-comment fa-lg"></i></i></a>
+                    </div>
+                    <div class="col-1">
+                      <a class="nav-link text-start" href="#"><i class="fa-solid fa-heart fa-lg"></i></a>
+                    </div>
+                    <div class="col-1">
+                      <a class="nav-link text-start" href="#"><i class="fa-solid fa-share-nodes fa-lg"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <p class="lead mt-3 mt-md-0 text-muted"><del>$800</del> <span class="text-success fw-bold">$760</span></p>
+                <p>A compact powerhouse packed with Google's latest AI innovations and a top-tier camera system.</p>
+                <h6 class="Device-Specifications-Title">Specifications</h6>
+                <ul>
+                  <li><span class="Device-Specifications">Display:</span> 6.3-inch Actua OLED with 120Hz refresh rate</li>
+                  <li><span class="Device-Specifications">Processor:</span> Google Tensor G4 with Titan M2 security coprocessor</li>
+                  <li><span class="Device-Specifications">Storage:</span> 128GB, 256GB</li>
+                  <li><span class="Device-Specifications">Camera:</span> Dual rear cameras with 50MP main sensor and 48MP ultrawide</li>
+                  <li><span class="Device-Specifications">Battery:</span> 4700 mAh with 27W wired fast charging</li>
+                </ul>
+              </div>
+            </div>
+            <hr>
+            <h6 class="mt-4">User Comments</h6>
+            <div class="mb-3">
+              <small class="text-muted">User123: </small>
+              <p>This product is fantastic! Highly recommend.</p>
+            </div>
+            <form>
+              <div class="mb-3">
+                <label for="comment5" class="form-label">Add a comment:</label>
+                <textarea class="form-control" id="comment5" rows="3"></textarea>
+              </div>
+              <button type="submit" class="btn btn-outline-secondary">Submit Comment</button>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-custom-secondary" data-bs-dismiss="modal">Close</button>
+            <a href="Payment.html" class="btn btn-custom-primary">Buy Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Page-->
+    <footer class="container-fluid">
+      <div class="row pt-4">
+        <div class="col-12 col-sm-6 col-md-4">
+          <h5>Quick Links</h5>
+          <div class="d-flex flex-column ms-3">
+            <a href="" class="footer-link footer-contact-info">Home</a>
+            <a href="" class="footer-link footer-contact-info">About us</a>
+            <a href="" class="footer-link footer-contact-info">Contact us</a>
+            <a href="" class="footer-link footer-contact-info">Frequently Asked Questions</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4 my-2">
+          <h5>Customer Support</h5>
+          <div class="d-flex flex-column ms-3">
+            <a href="" class="footer-link footer-contact-info">Terms of use</a>
+            <a href="" class="footer-link footer-contact-info">Privacy Policy</a>
+            <a href="" class="footer-link footer-contact-info">Track shipment</a>
+            <a href="" class="footer-link footer-contact-info">Payment methods</a>
+            <a href="" class="footer-link footer-contact-info">Return and Exchange Policy</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-4">
+          <h5>Contact us</h5>
+          <div class="d-flex flex-column ms-3">
+            <p class="footer-contact-info m-0">Phone: <a href="" class="text-decoration-none footer-link footer-contact-info">+964 771 620 7543</a></p>
+            <p class="footer-contact-info">Email: <a href="" class="text-decoration-none footer-link footer-contact-info">support@Onlinestore.com</a></p>
+            <div class="d-flex">
+              <a href="" class="social-icon"><i class="fa-brands fa-instagram fa-xl"></i></a>
+              <a href="" class="social-icon"><i class="fa-brands fa-facebook-f fa-lg px-3"></i></a>
+              <a href="" class="social-icon"><i class="fa-brands fa-tiktok fa-lg pe-3"></i></a>
+              <a href="" class="social-icon"><i class="fa-brands fa-lg fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <hr class="m-1">
+      <p class="text-center pb-1">© 2024 Online Store | All Rights Reserved </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

@@ -1,0 +1,227 @@
+ /* Color Palette */
+:root {
+    --primary-color: #00A6FB; /* لون أزرق فاتح ونابض بالحياة */
+    --secondary-color: #051A2C; /* لون أزرق داكن جدًا للخلفية والعناصر الأساسية */
+    --background-light: #F0F5F9; /* لون الخلفية الفاتح */
+    --text-dark: #333C48; /* لون النص الداكن */
+    --white: #FFFFFF;
+    --danger-color: #FF6B6B; /* لون أحمر زاهي للخطر */
+    --success-color: #1DD1A1; /* لون أخضر فاتح للنجاح */
+    --contact-info-color: #C0C0C0; /* لون رمادي فاتح لمعلومات الاتصال */
+    --card-glass-bg: rgba(255, 255, 255, 0.2); /* خلفية شبه شفافة للبطاقات */
+    --card-glass-border: rgba(255, 255, 255, 0.3); /* حدود شبه شفافة للبطاقات */
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: var(--background-light);
+}
+
+.navbar-toggler {
+    background-color: var(--background-light);
+}
+
+.title-page-deals {
+    text-transform: uppercase; /* يحول النص إلى حروف كبيرة */
+    filter: drop-shadow(4px 4px 5px #2ecc7071);
+}
+
+/* Header and Navigation Bar */
+.navbar {
+    background-color: var(--secondary-color);
+    border-bottom: 1px solid #ddd;
+}
+
+.navbar-toggler {
+    background-color: var(--background-light);
+}
+
+.navbar-brand-custom,
+.nav-link,
+.input-group-text-custom {
+    color: var(--background-light);
+}
+
+.nav-link:hover {
+    color: var(--primary-color);
+}
+
+.nav-link .fa-heart {
+    color: var(--danger-color);
+}
+
+.nav-link .fa-user{
+    color: var(--primary-color);
+}
+
+.nav-link .fa-comment {
+    color: var(--secondary-color);
+}
+
+.nav-link .fa-share-nodes {
+    color: var(--primary-color);
+}
+
+/* Footer Colors */
+footer {
+    background-color: var(--secondary-color);
+    color: var(--white);
+}
+
+footer h5 {
+    color: var(--primary-color);
+}
+
+.footer-link,
+footer p {
+    color: var(--white);
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: var(--primary-color);
+}
+
+.footer-contact-info {
+    color: var(--contact-info-color);
+}
+
+.social-icon {
+    color: var(--primary-color);
+    font-size: 1rem;
+}
+.social-icon:hover {
+    color: var(--text-dark);
+}
+
+/* Buttons */
+.btn-custom-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--white);
+}
+
+.btn-custom-primary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--success-color);
+}
+.btn-custom-secondary {
+    background-color: var(--text-dark);
+    border-color: var(--text-dark);
+    color: var(--white);
+}
+
+.btn-custom-secondary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--danger-color);
+}
+
+
+/* Page Content - Cards */
+.card {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    background-color: var(--card-glass-bg);
+    border: 1px solid var(--card-glass-border);
+    backdrop-filter: blur(10px); /* الخاصية المضافة */
+}
+
+.card-title {
+    white-space: normal;
+    color: var(--secondary-color);
+    font-size: medium;
+}
+
+.card-text {
+    color: var(--text-dark);
+}
+
+.card-footer {
+    background-color: var(--card-glass-bg);
+    margin-left: 2rem;
+    border-top: none;
+}
+
+.text-muted-custom {
+    color: #777;
+}
+
+/* Form Colors (Login/Signup/Payment) */
+.form-control-custom,
+.form-control-custom:focus {
+    background-color: #F8F9FA;
+    border-color: #ced4da;
+    color: var(--text-dark);
+}
+
+/* Modal (Pop-up) Custom Styling */
+.modal-content {
+    background-color: var(--background-light);
+    border: none;
+    border-radius: 10px;
+}
+
+.modal-header {
+    background-color: var(--white);
+    border-bottom: 1px solid var(--primary-color);
+    color: var(--secondary-color);
+}
+
+.modal-title {
+    color: var(--secondary-color);
+}
+
+.modal-body {
+    background-color: var(--white);
+    color: var(--text-dark);
+}
+
+.modal-footer {
+    background-color: var(--white);
+    border-top: 1px solid var(--primary-color);
+}
+
+.Device-Specifications-Title {
+    color: var(--primary-color);
+}
+.Device-Specifications {
+    color: var(--danger-color);
+}
+
+/* Additional styling for the scrollbar */
+.carousel-inner-container {
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    padding-bottom: 20px;
+}
+.carousel-item-custom {
+    display: inline-block;
+    width: 300px;
+}
+
+.carousel-indicators [data-bs-slide-to] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.main-hero-carousel .carousel-item img {
+    height: auto;
+    max-height: 80vh;
+    object-fit: contain;
+}
+
+.carousel-item img {
+    height: 240px;
+    object-fit: contain;
+}
+
+.carousel-indicators {
+    bottom: -60px;
+    margin-bottom: 2rem;
+}
